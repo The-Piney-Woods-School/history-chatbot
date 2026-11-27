@@ -1,0 +1,9 @@
+Chunks, embeddings and search
+
+A whole page is too much to search well, so each page is cut into smaller pieces called chunks. A chunk is a few sentences from one page. A chunk never crosses from one page to the next. That rule is what allows every answer to point to exactly one page.
+
+Each chunk is then turned into a long list of numbers called an embedding. The embedding captures the meaning of the text. Two pieces of text that mean similar things get similar numbers, even when they use different words. The embedding model that does this is a pretrained model, just like the chat model. Nobody in our class trained it.
+
+When a visitor asks a question, the question is turned into numbers the same way. The program then compares the question to every chunk and keeps the closest ones. This step is called retrieval. Only the retrieved chunks are shown to the chat model. If retrieval brings back the wrong page, the model has no chance of answering correctly, so most mistakes begin here.
+
+The size of a chunk matters. Small chunks are precise but can lose the surrounding context. Large chunks keep the context but can bury the one sentence that answers the question.

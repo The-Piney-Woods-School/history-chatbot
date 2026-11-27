@@ -1,0 +1,9 @@
+The citation rule and the test set
+
+The most important rule of this project is: no page, no answer. Every fact in an answer must cite the source it came from. When the chatbot cannot find a page that answers the question, it must refuse and say so. A refusal is not a failure. A confident answer with no citation is the failure, even when it happens to be right.
+
+The program does not simply trust the model to follow this rule. After the model writes an answer, the program checks that the answer cites at least one of the sources it was given. If the answer has no real citation, visitors are shown a refusal instead.
+
+To find out whether the chatbot is any good, your team writes a test set before changing anything. The test set is twenty questions whose answers you already know, each with the page where the answer is found. A few of the twenty should be questions the pages cannot answer, to test whether the chatbot refuses correctly.
+
+After every change you make, you run all twenty questions again and compare the score with the last run. Change one thing at a time. If you change two things at once, you cannot tell which one made the difference.

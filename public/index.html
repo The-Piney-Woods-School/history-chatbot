@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask Piney Woods History</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <!-- EDIT: the title of your chatbot -->
+    <h1>Ask Piney Woods History</h1>
+    <span>Answers come only from the school's own pages · every answer cites a page</span>
+  </header>
+
+  <div id="banner" class="banner" hidden></div>
+
+  <main>
+    <section class="chat">
+      <div id="messages" class="messages">
+        <!-- EDIT: the greeting visitors see first -->
+        <div class="bubble bot">Ask me a question. I only answer from the pages I have been given, and I will tell you which page each answer comes from.</div>
+      </div>
+
+      <form id="form" class="ask">
+        <input id="question" type="text" maxlength="300" autocomplete="off"
+               placeholder="Ask a question about the school's history…" aria-label="Your question">
+        <button id="send" type="submit">Ask</button>
+      </form>
+    </section>
+
+    <aside class="side">
+      <div class="panel">
+        <h2>Sources for the last answer</h2>
+        <div id="sources"><p class="muted">Sources appear here after you ask a question.</p></div>
+      </div>
+
+      <!-- EDIT: replace every __ with your real numbers. Include the misses. -->
+      <div class="note">
+        <b>About this chatbot.</b>
+        Built by AI Foundations students. It reads <span id="page-count">__</span> pages from
+        <span id="source-list">the school's own books</span>. Tested on __ questions with known
+        answers: __ correct, __ wrong page, __ refused. The language model is Google Gemini.
+        The knowledge is ours.
+      </div>
+    </aside>
+  </main>
+
+  <footer>The Piney Woods School · AI Foundations capstone</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

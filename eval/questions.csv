@@ -1,0 +1,7 @@
+id,question,expected_answer,expected_page
+1,What is a chunk?,A few sentences from one page; a piece of a page,2
+2,Why does a chunk never cross from one page to the next?,So every answer can point to exactly one page,2
+3,What should the chatbot do when it cannot find a page that answers the question?,Refuse and say so. No page no answer,3
+4,How many questions are in the test set?,Twenty,3
+5,What is it called when a language model makes something up?,A hallucination,1
+6,Who won the state basketball title in 1988?,(the pages do not say; the chatbot should refuse),none

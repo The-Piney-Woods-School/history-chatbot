@@ -1,0 +1,19 @@
+{
+  "name": "history-chatbot",
+  "version": "1.0.0",
+  "description": "AI as Keeper of the School's History: a chatbot that answers only from the school's own pages and cites every answer.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "ingest": "node ingest.js",
+    "score": "node score.js",
+    "check": "node check.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

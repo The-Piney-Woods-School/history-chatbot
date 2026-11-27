@@ -1,0 +1,7 @@
+What this chatbot is
+
+This chatbot answers questions using only the pages stored in its data folder. It does not answer from memory. The language model that writes the answers was trained by Google, and it has read a huge amount of text from the internet. But it knows nothing reliable about our school, and when a language model does not know something, it often makes something up that sounds right. That is called a hallucination.
+
+Our job is to stop that from happening. We do it in three ways. First, we give the model real pages to read. Second, we tell it to answer only from those pages. Third, we check its answer in code before a visitor ever sees it.
+
+Right now the only pages in the data folder are these three handbook pages. That is why the chatbot can explain how it works but cannot tell you anything about the history of the school yet. When your team adds pages from the school's own books, the chatbot will be able to answer history questions and name the page each answer came from.

@@ -1,0 +1,14 @@
+{
+  "name": "History Chatbot",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm install",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "History Chatbot", "onAutoForward": "openPreview" }
+  },
+  "secrets": {
+    "GEMINI_API_KEY": {
+      "description": "The school's Gemini API key. Your teacher sets this once for the whole class. Leave it empty to run in offline mode."
+    }
+  }
+}
