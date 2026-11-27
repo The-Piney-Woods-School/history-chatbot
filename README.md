@@ -42,6 +42,8 @@ You never see or type the key. It is stored as a secret. **Never paste a key int
 
 ## Adding pages
 
+**The class book is already in the `book` folder.** Open `book/README.md` for the three commands that load it.
+
 Each page is one text file in `data/pages`, named like this:
 
 ```
