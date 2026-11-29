@@ -83,8 +83,16 @@ app.post("/api/ask", async (req, res) => {
 app.use(express.static(PUBLIC_DIR));
 
 const port = process.env.PORT || 3000;
-app.listen(port, () => {
+const server = app.listen(port, () => {
   const mode = describeMode(currentIndex());
   console.log(`History Chatbot is running. Open http://localhost:${port}`);
   console.log(`Mode: ${mode.mode}${mode.message ? " — " + mode.message : ""}`);
+});
+
+// If the app is started twice, say so plainly and stop the second copy.
+server.on("error", (error) => {
+  if (error.code !== "EADDRINUSE") throw error;
+  console.log("History Chatbot is already running, so there is nothing to start.");
+  console.log("Look for the preview tab. To restart, press Ctrl + C in the terminal that is running it, then type: npm start");
+  process.exit(0);
 });

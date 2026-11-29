@@ -7,13 +7,17 @@ The app already works. Right now it only knows three sample "handbook" pages tha
 ## Start it (5 minutes)
 
 1. On this repository's GitHub page, click the green **Code** button, choose the **Codespaces** tab, then **Create codespace on main**. Wait about a minute.
-2. In the terminal at the bottom, type:
-   ```bash
-   npm start
-   ```
-3. A preview opens. Ask it: `What is a chunk?` Then ask: `When was the school founded?` The first gets an answer with a page tag. The second gets a refusal, because no page about the school has been added yet. Both are correct.
+2. The app starts by itself and a preview opens. Ask it: `What is a chunk?` Then ask: `When was the school founded?` The first gets an answer with a page tag. The second gets a refusal, because no page about the school has been added yet. Both are correct.
 
-To stop the app, click in the terminal and press `Ctrl + C`.
+Everything runs inside this browser tab, so a Chromebook is all you need.
+
+If the preview does not appear, or you stopped the app, click in the **TERMINAL** panel at the bottom and type:
+
+```bash
+npm start
+```
+
+To stop the app, click in the terminal that is running it and press `Ctrl + C`. To type other commands such as `npm run ingest` while the app keeps running, open a second terminal with the **+** button at the top right of the terminal panel.
 
 ## Two modes
 
@@ -118,5 +122,7 @@ Start reading with `lib/answer.js`. It is the heart of the project, and its five
 | "reached the free limit" | The free daily or per-minute allowance is used up. Wait, then try again |
 | Ingest says it skipped files | A page file has the wrong name. It must look like `some-name_p014.txt` |
 | The preview is blank | The app is not running. Type `npm start` |
+| "already running, so there is nothing to start" | Not an error. The app started by itself. Look for the preview tab |
+| No terminal panel at the bottom | Click the three-line menu at the top left, then **Terminal**, then **New Terminal** |
 
 When the chatbot is ready for the public, follow `DEPLOY.md`.
