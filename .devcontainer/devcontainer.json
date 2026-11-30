@@ -5,7 +5,7 @@
   "postAttachCommand": "npm start",
   "forwardPorts": [3000],
   "portsAttributes": {
-    "3000": { "label": "History Chatbot", "onAutoForward": "openPreview" }
+    "3000": { "label": "History Chatbot", "onAutoForward": "openBrowser" }
   },
   "secrets": {
     "GEMINI_API_KEY": {

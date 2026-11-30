@@ -7,11 +7,13 @@ The app already works. Right now it only knows three sample "handbook" pages tha
 ## Start it (5 minutes)
 
 1. On this repository's GitHub page, click the green **Code** button, choose the **Codespaces** tab, then **Create codespace on main**. Wait about a minute.
-2. The app starts by itself and a preview opens. Ask it: `What is a chunk?` Then ask: `When was the school founded?` The first gets an answer with a page tag. The second gets a refusal, because no page about the school has been added yet. Both are correct.
+2. The app starts by itself and opens in a new browser tab. Ask it: `What is a chunk?` Then ask: `When was the school founded?` The first gets an answer with a page tag. The second gets a refusal, because no page about the school has been added yet. Both are correct.
 
 Everything runs inside this browser tab, so a Chromebook is all you need.
 
-If the preview does not appear, or you stopped the app, click in the **TERMINAL** panel at the bottom and type:
+**If no new tab opens,** your browser may have blocked the pop-up. Click the **Ports** tab at the bottom, find the row for port 3000, and click the globe icon in that row.
+
+If the Ports tab is empty, or you stopped the app, click in the **TERMINAL** panel at the bottom and type:
 
 ```bash
 npm start
@@ -122,7 +124,8 @@ Start reading with `lib/answer.js`. It is the heart of the project, and its five
 | "reached the free limit" | The free daily or per-minute allowance is used up. Wait, then try again |
 | Ingest says it skipped files | A page file has the wrong name. It must look like `some-name_p014.txt` |
 | The preview is blank | The app is not running. Type `npm start` |
-| "already running, so there is nothing to start" | Not an error. The app started by itself. Look for the preview tab |
+| "already running, so there is nothing to start" | Not an error. The app started by itself. Open it from the **Ports** tab with the globe icon |
+| A grey page with a broken-page icon inside the editor | The editor's built-in preview cannot show the app. Use the globe icon in the **Ports** tab to open it in a normal tab |
 | No terminal panel at the bottom | Click the three-line menu at the top left, then **Terminal**, then **New Terminal** |
 
 When the chatbot is ready for the public, follow `DEPLOY.md`.

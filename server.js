@@ -93,6 +93,6 @@ const server = app.listen(port, () => {
 server.on("error", (error) => {
   if (error.code !== "EADDRINUSE") throw error;
   console.log("History Chatbot is already running, so there is nothing to start.");
-  console.log("Look for the preview tab. To restart, press Ctrl + C in the terminal that is running it, then type: npm start");
+  console.log("To see it, open the Ports tab and click the globe icon. To restart, press Ctrl + C in the terminal that is running it, then type: npm start");
   process.exit(0);
 });
